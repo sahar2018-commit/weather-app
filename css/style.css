@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, #0B7DA1, #33AADD, #2DC8EA);
+  font-family: 'Vazirmatn', sans-serif;
+  color: #fff;
+  width: 1440px;
+  height: 776px;
+  font-size: 20px;
+  gap: 80px;
+  padding-top: 68px;
+  padding-right: 58px;
+  padding-bottom: 68px;
+  padding-left: 58px;
+
+}
+/* ===== کارت هوا ===== */
+.weather-card {
+  position: absolute;
+  top: 198px;
+  right: 118px;
+  bottom: 229px;
+  left: 1042px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 400px;
+  height: 417px;
+  padding-right: 60px;
+  padding-left: 60px;
+
+}
+
+/* آیکون */
+.weather-icon {
+  font-size: 120px;
+  line-height: 1;
+  margin-bottom: 16px;
+  width: 280;
+  height: 280;
+}
+.weather-icon img {
+  width: 280;
+  height: 280;
+}
+
+.weather-statues{
+  width: 280;
+  height: 137;
+  gap: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.des {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 84;
+  height: 94;
+  gap: 12;
+}
+
+/* دما */
+.weather-temp {
+  font: Vazirmatn;
+  width: 52;
+  height: 63;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 100%;
+  font-style: Bold;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* شرح هوا */
+.weather-desc {
+  width: 84px;
+  height: 31px;
+  font-family: Vazirmatn;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* حداقل و حداکثر */
+.weather-range {
+  display: flex;
+  gap: 36px;
+  font-size: 20px;
+  opacity: 0.85;
+  margin-top: 8px;
+  width: 200;
+  height: 31;
+}
+.top-bar {
+  width: 1324;
+  height: 50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  width: 100%;
+  top: 68px;
+  left: 58px;
+  right: 58px;
+  bottom: 726px;
+}
+
+.date-box {
+  width: 150;
+  height: 31;
+  font-size: 20px;
+  color: #fff;
+  opacity: 0.85;
+  font-family: Vazirmatn;
+  font-weight: 300;
+  font-style: Light;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.search-box {
+  display: flex;
+  flex-direction: row-reverse;  
+  align-items: center;
+  gap: 10px;
+  padding: 15px 20px 15px 25px;
+  width: 418px;
+  height: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 30px;
+  background-color: transparent;
+  color: #fff;
+  font-size: 18px;
+}
+.search-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;   
+  height: 24px;  
+  flex-shrink: 0;
+  
+}
+
+.search-icon-box svg {
+  width: 18px;
+  height: 21.73;
+  top: 2px;
+  left: 3px;
+  display: block;
+}
+.search-city {
+  width: 77;
+  height: 24;
+  flex: 1;
+  text-align: right;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: right;
+  vertical-align: middle;
+  color: #fff;
+}
+
+
+
+
